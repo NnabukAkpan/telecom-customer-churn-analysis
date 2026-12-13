@@ -7,7 +7,7 @@
 ![Pandas](https://img.shields.io/badge/Pandas-EDA-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 ## 📌 Project Overview
-Customer churn is one of the most significant challenges faced by telecommunications companies, as retaining existing customers is substantially more cost-effective than acquiring new ones. This project presents an end-to-end analytics solution that identifies churn drivers, predicts customer attrition, and recommends actionable retention strategies.
+Customer churn is one of the biggest challenges for telecommunications companies, as retaining existing customers is far more cost-effective than acquiring new ones. This project presents an end-to-end analytics solution that identifies churn drivers, predicts customer attrition, and recommends actionable retention strategies.
 
 By combining data cleaning, exploratory data analysis (EDA), statistical hypothesis testing, business intelligence reporting, machine learning, and prescriptive analytics, this workflow transforms raw telecom customer data into executive-ready business decisions.
 
